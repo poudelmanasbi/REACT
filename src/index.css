@@ -1,0 +1,119 @@
+.card{
+  border: 1px solid black;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px;
+  padding: 0px;
+  margin: 10px;
+  text-align: center;
+  max-width: 800px;
+  display: inline-block;
+
+}
+
+.card .card-image{
+  max-width: 60%;
+  height:auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+
+
+}
+
+.card .card-title{
+  max-width: 500px;
+}
+
+.button{
+  background-color: blue;
+  color: black;
+  padding:10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.student{
+  font-family: Arial, sans-serif;
+  font-size: 2em;
+  padding: 20px;
+  border: 10px solid;
+}
+
+.student p{
+  margin: 0;
+}
+
+ .welcome-message{
+  font-size: 2em;
+  background-color: green;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.login-message{
+  font-size: 2em;
+  background-color: red;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0;
+}
+
+.list-category{
+  font-size: 2.5em;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 10px;
+  text-align: center;
+  border: 3px solid;
+  border-radius: 5px;
+  background-color: burlywood;
+
+}
+
+.list-items li{
+  font-size: 2em;
+  list-style: none;
+  color: burlywood;
+  text-align: center;
+  margin: 0;
+}
+
+.list-items li:hover{
+  color: burlywood;
+  cursor: pointer;
+}
+
+.counter-container{
+  text-align: center;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.count-display{
+  font-size: 4em;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+counter-button{
+  width: 150px;
+  height: 50px;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0px 5px;
+  background-color: hsl(hue, saturation, lightness);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor:pointer;
+}
+
+.counter-button:hover{
+  background-color: brown;
+}
+
+
+
+
